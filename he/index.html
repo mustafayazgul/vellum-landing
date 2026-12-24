@@ -1,239 +1,60 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="he" dir="rtl">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vellum — Vellum</title>
-  <meta name="description" content="Vellum — אפליקציית כמוסת זמן להודעות קול ווידאו לעתיד.">
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@300;400;500;600&display=swap');
-
-    :root {
-      --bg: #faf8f3;
-      --bg-elevated: #ffffff;
-      --ink: #1a1612;
-      --ink-soft: #5a544c;
-      --ink-faint: #8a8377;
-      --gold: #b8893d;
-      --line: #e6dfd1;
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.7;
-      font-size: 17px;
-    }
-
-    .nav {
-      background: var(--ink);
-      color: var(--bg);
-      padding: 1rem 2rem;
-    }
-
-    .nav-inner {
-      max-width: 760px;
-      margin: 0 auto;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .nav a {
-      color: var(--bg);
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    .nav-brand {
-      font-family: 'Fraunces', serif;
-      font-size: 1.3rem;
-      font-style: italic;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 1.5rem;
-      font-size: 0.9rem;
-    }
-
-    .nav-links a {
-      color: rgba(250, 248, 243, 0.7);
-      transition: color 0.2s;
-    }
-
-    .nav-links a:hover {
-      color: var(--bg);
-    }
-
-    main {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 3rem 2rem 5rem;
-    }
-
-    h1 {
-      font-family: 'Fraunces', serif;
-      font-weight: 400;
-      font-size: clamp(2rem, 5vw, 2.75rem);
-      line-height: 1.1;
-      margin-bottom: 0.5rem;
-      letter-spacing: -0.02em;
-    }
-
-    h2 {
-      font-family: 'Fraunces', serif;
-      font-weight: 500;
-      font-size: 1.5rem;
-      margin: 2.5rem 0 0.8rem;
-      color: var(--ink);
-    }
-
-    h3 {
-      font-family: 'Inter', sans-serif;
-      font-weight: 600;
-      font-size: 1.1rem;
-      margin: 1.8rem 0 0.5rem;
-      color: var(--ink);
-    }
-
-    p {
-      margin-bottom: 1rem;
-      color: var(--ink-soft);
-    }
-
-    strong {
-      color: var(--ink);
-      font-weight: 600;
-    }
-
-    ul,
-    ol {
-      margin: 0 0 1rem 1.5rem;
-      color: var(--ink-soft);
-    }
-
-    li {
-      margin-bottom: 0.4rem;
-    }
-
-    a {
-      color: var(--gold);
-      text-decoration: none;
-      border-bottom: 1px solid transparent;
-      transition: border 0.2s;
-    }
-
-    a:hover {
-      border-bottom-color: var(--gold);
-    }
-
-    hr {
-      border: none;
-      border-top: 1px solid var(--line);
-      margin: 3rem 0;
-    }
-
-    code {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.88em;
-      background: rgba(184, 137, 61, 0.1);
-      padding: 0.15em 0.4em;
-      border-radius: 3px;
-      color: var(--ink);
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1.5rem 0;
-      font-size: 0.95rem;
-    }
-
-    th,
-    td {
-      text-align: left;
-      padding: 0.75rem 1rem;
-      border-bottom: 1px solid var(--line);
-    }
-
-    th {
-      font-weight: 600;
-      color: var(--ink);
-      background: rgba(184, 137, 61, 0.05);
-    }
-
-    td {
-      color: var(--ink-soft);
-    }
-
-    .meta {
-      color: var(--ink-faint);
-      font-size: 0.9rem;
-      margin-bottom: 3rem;
-      padding-bottom: 1.5rem;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .locale-switcher {
-      text-align: center;
-      padding: 2rem 0;
-      border-top: 1px solid var(--line);
-      margin-top: 4rem;
-      color: var(--ink-faint);
-      font-size: 0.85rem;
-    }
-
-    .locale-switcher a {
-      margin: 0 0.4rem;
-      color: var(--ink-soft);
-    }
-
-    footer {
-      text-align: center;
-      padding: 2rem;
-      color: var(--ink-faint);
-      font-size: 0.85rem;
-    }
-
-    [dir="rtl"] ul,
-    [dir="rtl"] ol {
-      margin: 0 1.5rem 1rem 0;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vellum: קפסולת זמן דיגיטלית בקול ובווידאו</title>
+<meta name="description" content="הקליטו היום הודעה קולית או וידאו וחתמו אותה עד התאריך שתבחרו, גם ל-25 שנה. קפסולת זמן ל-iPhone ול-iPad.">
+<link rel="canonical" href="https://vellumapp.net/he/">
+<link rel="alternate" hreflang="en" href="https://vellumapp.net/">
+<link rel="alternate" hreflang="tr" href="https://vellumapp.net/tr/">
+<link rel="alternate" hreflang="de" href="https://vellumapp.net/de/">
+<link rel="alternate" hreflang="fr" href="https://vellumapp.net/fr/">
+<link rel="alternate" hreflang="es-ES" href="https://vellumapp.net/es-es/">
+<link rel="alternate" hreflang="es-MX" href="https://vellumapp.net/es-mx/">
+<link rel="alternate" hreflang="pt-BR" href="https://vellumapp.net/pt-br/">
+<link rel="alternate" hreflang="pt-PT" href="https://vellumapp.net/pt-pt/">
+<link rel="alternate" hreflang="it" href="https://vellumapp.net/it/">
+<link rel="alternate" hreflang="ro" href="https://vellumapp.net/ro/">
+<link rel="alternate" hreflang="el" href="https://vellumapp.net/el/">
+<link rel="alternate" hreflang="ru" href="https://vellumapp.net/ru/">
+<link rel="alternate" hreflang="ar" href="https://vellumapp.net/ar/">
+<link rel="alternate" hreflang="he" href="https://vellumapp.net/he/">
+<link rel="alternate" hreflang="hi" href="https://vellumapp.net/hi/">
+<link rel="alternate" hreflang="id" href="https://vellumapp.net/id/">
+<link rel="alternate" hreflang="ms" href="https://vellumapp.net/ms/">
+<link rel="alternate" hreflang="ja" href="https://vellumapp.net/ja/">
+<link rel="alternate" hreflang="ko" href="https://vellumapp.net/ko/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vellumapp.net/zh/">
+<link rel="alternate" hreflang="th" href="https://vellumapp.net/th/">
+<link rel="alternate" hreflang="vi" href="https://vellumapp.net/vi/">
+<link rel="alternate" hreflang="x-default" href="https://vellumapp.net/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="apple-itunes-app" content="app-id=6768291137">
+<meta name="theme-color" content="#0E0B14">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vellum">
+<meta property="og:title" content="Vellum: קפסולת זמן דיגיטלית בקול ובווידאו">
+<meta property="og:description" content="הקליטו היום הודעה קולית או וידאו וחתמו אותה עד התאריך שתבחרו, גם ל-25 שנה. קפסולת זמן ל-iPhone ול-iPad.">
+<meta property="og:url" content="https://vellumapp.net/he/">
+<meta property="og:image" content="https://vellumapp.net/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon-64.png" type="image/png"><link rel="apple-touch-icon" href="/assets/icon-180.png"><link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "@id": "https://vellumapp.net/#app", "name": "Vellum: Time Capsule", "url": "https://vellumapp.net/he/", "description": "הקליטו היום הודעה קולית או וידאו וחתמו אותה עד התאריך שתבחרו, גם ל-25 שנה. קפסולת זמן ל-iPhone ול-iPad.", "operatingSystem": "iOS, iPadOS", "applicationCategory": "LifestyleApplication", "inLanguage": "he", "image": "https://vellumapp.net/assets/icon-512.png", "screenshot": "https://vellumapp.net/assets/shots/he-01.webp", "installUrl": "https://apps.apple.com/app/id6768291137", "sameAs": ["https://apps.apple.com/app/id6768291137"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "@id": "https://mustafayazgulu.com/#person", "name": "Mustafa Yazgülü", "url": "https://mustafayazgulu.com/"}}, {"@type": "WebSite", "@id": "https://vellumapp.net/#website", "name": "Vellum", "alternateName": "Vellum: Time Capsule", "url": "https://vellumapp.net/"}, {"@type": "FAQPage", "inLanguage": "he", "mainEntity": [{"@type": "Question", "name": "אפשר לפתוח קפסולה מוקדם?", "acceptedAnswer": {"@type": "Answer", "text": "לא. אף אחד לא יכול לפתוח אותה לפני התאריך, לא אתם ולא אנחנו."}}, {"@type": "Question", "name": "אפשר לשלוח קפסולה למישהו אחר?", "acceptedAnswer": {"@type": "Answer", "text": "כן. משתפים קישור והקפסולה עוברת ל-iCloud של האדם השני. מאותו רגע היא שלו."}}, {"@type": "Question", "name": "Vellum בחינם?", "acceptedAnswer": {"@type": "Answer", "text": "ההורדה בחינם. קפסולות נוספות הן רכישה חד-פעמית, ואין מנוי."}}, {"@type": "Question", "name": "מה קורה אם אחליף טלפון?", "acceptedAnswer": {"@type": "Answer", "text": "התחברו עם אותו חשבון Apple והקפסולות יחזרו."}}, {"@type": "Question", "name": "יש גרסה לאנדרואיד?", "acceptedAnswer": {"@type": "Answer", "text": "לא. Vellum פועלת ב-iPhone וב-iPad כי הקפסולות נשמרות ב-iCloud."}}]}]}</script>
 </head>
-
 <body>
-
-  <nav class="nav">
-    <div class="nav-inner">
-      <a href="/" class="nav-brand">Vellum</a>
-      <div class="nav-links">
-        <a href="/he/privacy/">פרטיות</a>
-        <a href="/he/terms/">תנאים</a>
-        <a href="/he/support/">תמיכה</a>
-      </div>
-    </div>
-  </nav>
-
-  <main>
-    <h1>Vellum</h1>
-    <p>כמוסות אודיו ווידאו לעתיד.</p>
-    <p><a href="https://apps.apple.com/us/app/vellum-time-capsule/id6768291137">הורדה ב-App Store</a></p>
-  </main>
-
-  <footer>
-    © 2026 Vellum · <a href="mailto:vellumcapsuleapp@gmail.com">vellumcapsuleapp@gmail.com</a>
-  </footer>
-
+<header class="wrap top"><a class="brand" href="/he/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 6L12 18L19 6" stroke="#d4a574" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 12Q6.5 9 9 12T14 12T21 12" stroke="#c75d4b" stroke-width="1.3" stroke-linecap="round" opacity=".85"/></svg><span>Vellum</span></a><nav><a href="#faq">שאלות נפוצות</a><a href="/he/support/">תמיכה</a></nav></header>
+<main class="wrap">
+<section class="hero"><h1>קפסולת זמן לקול שלכם</h1><p class="lead">השאירו הודעה לעצמכם בעתיד או לאדם אהוב. Vellum שומרת אותה חתומה עד היום שתבחרו, בעוד חודש או בעוד 25 שנה.</p><a class="btn" href="https://apps.apple.com/app/id6768291137">הורדה מ-App Store</a></section>
+<div class="shots"><img src="/assets/shots/he-01.webp" width="600" height="1298" alt="קפסולת זמן לקול שלכם"><img src="/assets/shots/he-03.webp" width="600" height="1298" alt="פתחו אותה כשהיום מגיע, או תנו אותה במתנה באמצעות קישור." loading=lazy><img src="/assets/shots/he-04.webp" width="600" height="1298" alt="הקפסולות נשארות ב-iCloud שלכם" loading=lazy></div>
+<section><h2>איך זה עובד</h2><ol><li>הקליטו הודעה קולית או וידאו והוסיפו הערה אם תרצו.</li><li>בחרו את תאריך הפתיחה. עד אז הקפסולה נשארת חתומה, גם בפניכם.</li><li>פתחו אותה כשהיום מגיע, או תנו אותה במתנה באמצעות קישור.</li></ol></section>
+<section><h2>מה שמים בקפסולת זמן</h2><div class="grid"><div><h3>מכתב לעצמכם בעתיד</h3><p>ספרו למה אתם מקווים, מה מטריד אתכם ומה לא תרצו לשכוח, והקשיבו בעוד חמש או עשר שנים.</p></div><div><h3>הודעה ליום הולדת 18 של הילד</h3><p>הקליטו אחת בכל שנה, כדי שישמע איך נשמע הקול שלכם כשהיה קטן.</p></div><div><h3>קפסולה לחתונה או ליום נישואים</h3><p>הקליטו היום את ההבטחות שלכם ופתחו אותן יחד ביום נישואים עתידי.</p></div><div><h3>סיום לימודים או התחלה חדשה</h3><p>שמרו את היום הראשון והקשיבו לו ביום האחרון.</p></div></div></section>
+<section><h2>הקפסולות נשארות ב-iCloud שלכם</h2><p>ל-Vellum אין שרת משלה. הקפסולות מוצפנות ונשמרות בחשבון ה-iCloud שלכם, ולכן איננו יכולים להאזין להן. גם אם תמחקו את האפליקציה, הן יישארו שם.</p></section>
+<section id="faq"><h2>שאלות נפוצות</h2><details><summary>אפשר לפתוח קפסולה מוקדם?</summary><p>לא. אף אחד לא יכול לפתוח אותה לפני התאריך, לא אתם ולא אנחנו.</p></details><details><summary>אפשר לשלוח קפסולה למישהו אחר?</summary><p>כן. משתפים קישור והקפסולה עוברת ל-iCloud של האדם השני. מאותו רגע היא שלו.</p></details><details><summary>Vellum בחינם?</summary><p>ההורדה בחינם. קפסולות נוספות הן רכישה חד-פעמית, ואין מנוי.</p></details><details><summary>מה קורה אם אחליף טלפון?</summary><p>התחברו עם אותו חשבון Apple והקפסולות יחזרו.</p></details><details><summary>יש גרסה לאנדרואיד?</summary><p>לא. Vellum פועלת ב-iPhone וב-iPad כי הקפסולות נשמרות ב-iCloud.</p></details></section>
+<section class="end"><a class="btn" href="https://apps.apple.com/app/id6768291137">הורדה מ-App Store</a></section>
+</main>
+<footer class="wrap"><nav class="langs"><a href="/" lang="en" hreflang="en">English</a><a href="/tr/" lang="tr" hreflang="tr">Türkçe</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/fr/" lang="fr" hreflang="fr">Français</a><a href="/es-es/" lang="es-ES" hreflang="es-ES">Español (España)</a><a href="/es-mx/" lang="es-MX" hreflang="es-MX">Español (México)</a><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/pt-pt/" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a><a href="/it/" lang="it" hreflang="it">Italiano</a><a href="/ro/" lang="ro" hreflang="ro">Română</a><a href="/el/" lang="el" hreflang="el">Ελληνικά</a><a href="/ru/" lang="ru" hreflang="ru">Русский</a><a href="/ar/" lang="ar" hreflang="ar">العربية</a><a href="/he/" lang="he" hreflang="he">עברית</a><a href="/hi/" lang="hi" hreflang="hi">हिन्दी</a><a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/ms/" lang="ms" hreflang="ms">Bahasa Melayu</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko">한국어</a><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/th/" lang="th" hreflang="th">ไทย</a><a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a></nav><p><a href="/he/privacy/">פרטיות</a> · <a href="/he/terms/">תנאים</a> · <a href="/he/support/">תמיכה</a> · <a href="mailto:vellumcapsuleapp@gmail.com">vellumcapsuleapp@gmail.com</a></p><p>© 2026 Vellum · <a href="https://mustafayazgulu.com/">Mustafa Yazgülü</a></p></footer>
 </body>
-
 </html>

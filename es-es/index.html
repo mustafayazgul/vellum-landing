@@ -1,239 +1,60 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es-ES" dir="ltr">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vellum — Vellum</title>
-  <meta name="description" content="Vellum — Una aplicación de cápsula del tiempo para mensajes de audio y vídeo para el futuro.">
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@300;400;500;600&display=swap');
-
-    :root {
-      --bg: #faf8f3;
-      --bg-elevated: #ffffff;
-      --ink: #1a1612;
-      --ink-soft: #5a544c;
-      --ink-faint: #8a8377;
-      --gold: #b8893d;
-      --line: #e6dfd1;
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.7;
-      font-size: 17px;
-    }
-
-    .nav {
-      background: var(--ink);
-      color: var(--bg);
-      padding: 1rem 2rem;
-    }
-
-    .nav-inner {
-      max-width: 760px;
-      margin: 0 auto;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .nav a {
-      color: var(--bg);
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    .nav-brand {
-      font-family: 'Fraunces', serif;
-      font-size: 1.3rem;
-      font-style: italic;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 1.5rem;
-      font-size: 0.9rem;
-    }
-
-    .nav-links a {
-      color: rgba(250, 248, 243, 0.7);
-      transition: color 0.2s;
-    }
-
-    .nav-links a:hover {
-      color: var(--bg);
-    }
-
-    main {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 3rem 2rem 5rem;
-    }
-
-    h1 {
-      font-family: 'Fraunces', serif;
-      font-weight: 400;
-      font-size: clamp(2rem, 5vw, 2.75rem);
-      line-height: 1.1;
-      margin-bottom: 0.5rem;
-      letter-spacing: -0.02em;
-    }
-
-    h2 {
-      font-family: 'Fraunces', serif;
-      font-weight: 500;
-      font-size: 1.5rem;
-      margin: 2.5rem 0 0.8rem;
-      color: var(--ink);
-    }
-
-    h3 {
-      font-family: 'Inter', sans-serif;
-      font-weight: 600;
-      font-size: 1.1rem;
-      margin: 1.8rem 0 0.5rem;
-      color: var(--ink);
-    }
-
-    p {
-      margin-bottom: 1rem;
-      color: var(--ink-soft);
-    }
-
-    strong {
-      color: var(--ink);
-      font-weight: 600;
-    }
-
-    ul,
-    ol {
-      margin: 0 0 1rem 1.5rem;
-      color: var(--ink-soft);
-    }
-
-    li {
-      margin-bottom: 0.4rem;
-    }
-
-    a {
-      color: var(--gold);
-      text-decoration: none;
-      border-bottom: 1px solid transparent;
-      transition: border 0.2s;
-    }
-
-    a:hover {
-      border-bottom-color: var(--gold);
-    }
-
-    hr {
-      border: none;
-      border-top: 1px solid var(--line);
-      margin: 3rem 0;
-    }
-
-    code {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.88em;
-      background: rgba(184, 137, 61, 0.1);
-      padding: 0.15em 0.4em;
-      border-radius: 3px;
-      color: var(--ink);
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1.5rem 0;
-      font-size: 0.95rem;
-    }
-
-    th,
-    td {
-      text-align: left;
-      padding: 0.75rem 1rem;
-      border-bottom: 1px solid var(--line);
-    }
-
-    th {
-      font-weight: 600;
-      color: var(--ink);
-      background: rgba(184, 137, 61, 0.05);
-    }
-
-    td {
-      color: var(--ink-soft);
-    }
-
-    .meta {
-      color: var(--ink-faint);
-      font-size: 0.9rem;
-      margin-bottom: 3rem;
-      padding-bottom: 1.5rem;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .locale-switcher {
-      text-align: center;
-      padding: 2rem 0;
-      border-top: 1px solid var(--line);
-      margin-top: 4rem;
-      color: var(--ink-faint);
-      font-size: 0.85rem;
-    }
-
-    .locale-switcher a {
-      margin: 0 0.4rem;
-      color: var(--ink-soft);
-    }
-
-    footer {
-      text-align: center;
-      padding: 2rem;
-      color: var(--ink-faint);
-      font-size: 0.85rem;
-    }
-
-    [dir="rtl"] ul,
-    [dir="rtl"] ol {
-      margin: 0 1.5rem 1rem 0;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vellum: cápsula del tiempo digital con voz y vídeo</title>
+<meta name="description" content="Graba hoy un mensaje de voz o vídeo y séllalo hasta la fecha que elijas, hasta 25 años después. Cápsula del tiempo para iPhone y iPad.">
+<link rel="canonical" href="https://vellumapp.net/es-es/">
+<link rel="alternate" hreflang="en" href="https://vellumapp.net/">
+<link rel="alternate" hreflang="tr" href="https://vellumapp.net/tr/">
+<link rel="alternate" hreflang="de" href="https://vellumapp.net/de/">
+<link rel="alternate" hreflang="fr" href="https://vellumapp.net/fr/">
+<link rel="alternate" hreflang="es-ES" href="https://vellumapp.net/es-es/">
+<link rel="alternate" hreflang="es-MX" href="https://vellumapp.net/es-mx/">
+<link rel="alternate" hreflang="pt-BR" href="https://vellumapp.net/pt-br/">
+<link rel="alternate" hreflang="pt-PT" href="https://vellumapp.net/pt-pt/">
+<link rel="alternate" hreflang="it" href="https://vellumapp.net/it/">
+<link rel="alternate" hreflang="ro" href="https://vellumapp.net/ro/">
+<link rel="alternate" hreflang="el" href="https://vellumapp.net/el/">
+<link rel="alternate" hreflang="ru" href="https://vellumapp.net/ru/">
+<link rel="alternate" hreflang="ar" href="https://vellumapp.net/ar/">
+<link rel="alternate" hreflang="he" href="https://vellumapp.net/he/">
+<link rel="alternate" hreflang="hi" href="https://vellumapp.net/hi/">
+<link rel="alternate" hreflang="id" href="https://vellumapp.net/id/">
+<link rel="alternate" hreflang="ms" href="https://vellumapp.net/ms/">
+<link rel="alternate" hreflang="ja" href="https://vellumapp.net/ja/">
+<link rel="alternate" hreflang="ko" href="https://vellumapp.net/ko/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vellumapp.net/zh/">
+<link rel="alternate" hreflang="th" href="https://vellumapp.net/th/">
+<link rel="alternate" hreflang="vi" href="https://vellumapp.net/vi/">
+<link rel="alternate" hreflang="x-default" href="https://vellumapp.net/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="apple-itunes-app" content="app-id=6768291137">
+<meta name="theme-color" content="#0E0B14">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vellum">
+<meta property="og:title" content="Vellum: cápsula del tiempo digital con voz y vídeo">
+<meta property="og:description" content="Graba hoy un mensaje de voz o vídeo y séllalo hasta la fecha que elijas, hasta 25 años después. Cápsula del tiempo para iPhone y iPad.">
+<meta property="og:url" content="https://vellumapp.net/es-es/">
+<meta property="og:image" content="https://vellumapp.net/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon-64.png" type="image/png"><link rel="apple-touch-icon" href="/assets/icon-180.png"><link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "@id": "https://vellumapp.net/#app", "name": "Vellum: Time Capsule", "url": "https://vellumapp.net/es-es/", "description": "Graba hoy un mensaje de voz o vídeo y séllalo hasta la fecha que elijas, hasta 25 años después. Cápsula del tiempo para iPhone y iPad.", "operatingSystem": "iOS, iPadOS", "applicationCategory": "LifestyleApplication", "inLanguage": "es-ES", "image": "https://vellumapp.net/assets/icon-512.png", "screenshot": "https://vellumapp.net/assets/shots/es-es-01.webp", "installUrl": "https://apps.apple.com/app/id6768291137", "sameAs": ["https://apps.apple.com/app/id6768291137"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "@id": "https://mustafayazgulu.com/#person", "name": "Mustafa Yazgülü", "url": "https://mustafayazgulu.com/"}}, {"@type": "WebSite", "@id": "https://vellumapp.net/#website", "name": "Vellum", "alternateName": "Vellum: Time Capsule", "url": "https://vellumapp.net/"}, {"@type": "FAQPage", "inLanguage": "es-ES", "mainEntity": [{"@type": "Question", "name": "¿Puedo abrir una cápsula antes de tiempo?", "acceptedAnswer": {"@type": "Answer", "text": "No. Nadie puede abrirla antes de la fecha, ni tú ni nosotros."}}, {"@type": "Question", "name": "¿Puedo enviar una cápsula a otra persona?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Compartes un enlace y la cápsula pasa al iCloud de la otra persona. Desde entonces es suya."}}, {"@type": "Question", "name": "¿Vellum es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "La descarga es gratis. Las cápsulas adicionales son compras únicas, sin suscripción."}}, {"@type": "Question", "name": "¿Y si cambio de móvil?", "acceptedAnswer": {"@type": "Answer", "text": "Inicia sesión con la misma cuenta de Apple y tus cápsulas volverán."}}, {"@type": "Question", "name": "¿Hay versión para Android?", "acceptedAnswer": {"@type": "Answer", "text": "No. Vellum funciona en iPhone y iPad porque guarda las cápsulas en iCloud."}}]}]}</script>
 </head>
-
 <body>
-
-  <nav class="nav">
-    <div class="nav-inner">
-      <a href="/" class="nav-brand">Vellum</a>
-      <div class="nav-links">
-        <a href="/es-es/privacy/">Privacidad</a>
-        <a href="/es-es/terms/">Términos</a>
-        <a href="/es-es/support/">Soporte</a>
-      </div>
-    </div>
-  </nav>
-
-  <main>
-    <h1>Vellum</h1>
-    <p>Cápsulas de audio y vídeo para el futuro.</p>
-    <p><a href="https://apps.apple.com/us/app/vellum-time-capsule/id6768291137">Descargar en App Store</a></p>
-  </main>
-
-  <footer>
-    © 2026 Vellum · <a href="mailto:vellumcapsuleapp@gmail.com">vellumcapsuleapp@gmail.com</a>
-  </footer>
-
+<header class="wrap top"><a class="brand" href="/es-es/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 6L12 18L19 6" stroke="#d4a574" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 12Q6.5 9 9 12T14 12T21 12" stroke="#c75d4b" stroke-width="1.3" stroke-linecap="round" opacity=".85"/></svg><span>Vellum</span></a><nav><a href="#faq">Preguntas frecuentes</a><a href="/es-es/support/">Soporte</a></nav></header>
+<main class="wrap">
+<section class="hero"><h1>Una cápsula del tiempo para tu voz</h1><p class="lead">Deja un mensaje a tu yo del futuro o a alguien a quien quieres. Vellum lo sella hasta el día que elijas, dentro de un mes o de 25 años.</p><a class="btn" href="https://apps.apple.com/app/id6768291137">Descargar en el App Store</a></section>
+<div class="shots"><img src="/assets/shots/es-es-01.webp" width="600" height="1298" alt="Una cápsula del tiempo para tu voz"><img src="/assets/shots/es-es-03.webp" width="600" height="1298" alt="Ábrela cuando llegue el día o regálala con un enlace." loading=lazy><img src="/assets/shots/es-es-04.webp" width="600" height="1298" alt="Tus cápsulas se quedan en tu iCloud" loading=lazy></div>
+<section><h2>Cómo funciona</h2><ol><li>Graba un mensaje de voz o vídeo y añade una nota si quieres.</li><li>Elige la fecha de apertura. Hasta entonces la cápsula sigue sellada, también para ti.</li><li>Ábrela cuando llegue el día o regálala con un enlace.</li></ol></section>
+<section><h2>Qué guardar en una cápsula del tiempo</h2><div class="grid"><div><h3>Una carta a tu yo del futuro</h3><p>Cuenta qué esperas, qué te preocupa y qué no quieres olvidar, y escúchalo dentro de cinco o diez años.</p></div><div><h3>Un mensaje para los 18 años de tu hijo</h3><p>Graba uno cada año para que oiga cómo sonaba tu voz cuando era pequeño.</p></div><div><h3>Una cápsula de boda o aniversario</h3><p>Grabad hoy vuestras promesas y abridlas juntos en un aniversario futuro.</p></div><div><h3>Una graduación o un nuevo comienzo</h3><p>Graba el primer día de algo y escúchalo el último.</p></div></div></section>
+<section><h2>Tus cápsulas se quedan en tu iCloud</h2><p>Vellum no tiene servidor propio. Las cápsulas se cifran y se guardan en tu cuenta de iCloud, así que no podemos escucharlas. Si borras la app, siguen ahí.</p></section>
+<section id="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Puedo abrir una cápsula antes de tiempo?</summary><p>No. Nadie puede abrirla antes de la fecha, ni tú ni nosotros.</p></details><details><summary>¿Puedo enviar una cápsula a otra persona?</summary><p>Sí. Compartes un enlace y la cápsula pasa al iCloud de la otra persona. Desde entonces es suya.</p></details><details><summary>¿Vellum es gratis?</summary><p>La descarga es gratis. Las cápsulas adicionales son compras únicas, sin suscripción.</p></details><details><summary>¿Y si cambio de móvil?</summary><p>Inicia sesión con la misma cuenta de Apple y tus cápsulas volverán.</p></details><details><summary>¿Hay versión para Android?</summary><p>No. Vellum funciona en iPhone y iPad porque guarda las cápsulas en iCloud.</p></details></section>
+<section class="end"><a class="btn" href="https://apps.apple.com/app/id6768291137">Descargar en el App Store</a></section>
+</main>
+<footer class="wrap"><nav class="langs"><a href="/" lang="en" hreflang="en">English</a><a href="/tr/" lang="tr" hreflang="tr">Türkçe</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/fr/" lang="fr" hreflang="fr">Français</a><a href="/es-es/" lang="es-ES" hreflang="es-ES">Español (España)</a><a href="/es-mx/" lang="es-MX" hreflang="es-MX">Español (México)</a><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/pt-pt/" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a><a href="/it/" lang="it" hreflang="it">Italiano</a><a href="/ro/" lang="ro" hreflang="ro">Română</a><a href="/el/" lang="el" hreflang="el">Ελληνικά</a><a href="/ru/" lang="ru" hreflang="ru">Русский</a><a href="/ar/" lang="ar" hreflang="ar">العربية</a><a href="/he/" lang="he" hreflang="he">עברית</a><a href="/hi/" lang="hi" hreflang="hi">हिन्दी</a><a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/ms/" lang="ms" hreflang="ms">Bahasa Melayu</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko">한국어</a><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="/th/" lang="th" hreflang="th">ไทย</a><a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a></nav><p><a href="/es-es/privacy/">Privacidad</a> · <a href="/es-es/terms/">Términos</a> · <a href="/es-es/support/">Soporte</a> · <a href="mailto:vellumcapsuleapp@gmail.com">vellumcapsuleapp@gmail.com</a></p><p>© 2026 Vellum · <a href="https://mustafayazgulu.com/">Mustafa Yazgülü</a></p></footer>
 </body>
-
 </html>

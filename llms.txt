@@ -1,0 +1,53 @@
+# Vellum: Time Capsule
+
+> Record a voice or video message today and seal it until a date you choose, up to 25 years away. A digital time capsule for iPhone and iPad.
+
+Vellum is an iPhone and iPad app (iOS 18 or later) by Mustafa Yazgülü. Record a message to your future self or to someone you love. Vellum seals it until the day you choose, from one month to 25 years from now. Vellum has no server of its own. Capsules are encrypted and kept in your own iCloud account, so we cannot listen to them. If you delete the app, they stay there.
+
+- App Store: https://apps.apple.com/app/id6768291137
+- Website: https://vellumapp.net/
+- Support: https://vellumapp.net/en/support/
+- Privacy: https://vellumapp.net/en/privacy/
+
+## How it works
+
+1. Record a voice or video message, and add a note if you like.
+2. Choose the opening date. Until then the capsule stays sealed, even for you.
+3. Open it when the day comes, or send it as a gift with a link.
+
+## Questions
+
+**Can I open a capsule early?** No. Nobody can open it before its date, including you and us.
+
+**Can I send a time capsule to someone else?** Yes. You share a link, and the capsule moves to the other person's iCloud. From then on it is theirs.
+
+**Is Vellum free?** The app is free to download. Extra capsules are one-time purchases, and there is no subscription.
+
+**What happens if I change my phone?** Sign in with the same Apple Account on the new phone and your capsules come back.
+
+**Is there an Android version?** No. Vellum works on iPhone and iPad, because it keeps capsules in iCloud.
+
+## Languages
+
+- [English](https://vellumapp.net/)
+- [Türkçe](https://vellumapp.net/tr/)
+- [Deutsch](https://vellumapp.net/de/)
+- [Français](https://vellumapp.net/fr/)
+- [Español (España)](https://vellumapp.net/es-es/)
+- [Español (México)](https://vellumapp.net/es-mx/)
+- [Português (Brasil)](https://vellumapp.net/pt-br/)
+- [Português (Portugal)](https://vellumapp.net/pt-pt/)
+- [Italiano](https://vellumapp.net/it/)
+- [Română](https://vellumapp.net/ro/)
+- [Ελληνικά](https://vellumapp.net/el/)
+- [Русский](https://vellumapp.net/ru/)
+- [العربية](https://vellumapp.net/ar/)
+- [עברית](https://vellumapp.net/he/)
+- [हिन्दी](https://vellumapp.net/hi/)
+- [Bahasa Indonesia](https://vellumapp.net/id/)
+- [Bahasa Melayu](https://vellumapp.net/ms/)
+- [日本語](https://vellumapp.net/ja/)
+- [한국어](https://vellumapp.net/ko/)
+- [简体中文](https://vellumapp.net/zh/)
+- [ไทย](https://vellumapp.net/th/)
+- [Tiếng Việt](https://vellumapp.net/vi/)

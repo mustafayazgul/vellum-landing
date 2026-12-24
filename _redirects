@@ -1,0 +1,12 @@
+/en/ / 301
+/privacy /en/privacy/ 301
+/privacy/ /en/privacy/ 301
+/terms /en/terms/ 301
+/terms/ /en/terms/ 301
+/support /en/support/ 301
+/support/ /en/support/ 301
+/status /en/support/ 302
+/CLAUDE.md / 301
+/README.md / 301
+/tools/* / 301
+/gift/:token /gift/ 200
