@@ -13,7 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://vellumapp.net"
-UPDATED = "2026-12-24"
+UPDATED = "2026-12-25"
 APP = "https://apps.apple.com/app/id6768291137"
 exec((ROOT / "tools" / "copy.py").read_text())
 

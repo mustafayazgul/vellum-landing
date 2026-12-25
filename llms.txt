@@ -11,7 +11,7 @@ Vellum is an iPhone and iPad app (iOS 18 or later) by Mustafa Yazgülü. Record 
 
 ## How it works
 
-1. Record a voice or video message, and add a note if you like.
+1. Record a voice or video message, or write a letter with photos.
 2. Choose the opening date. Until then the capsule stays sealed, even for you.
 3. Open it when the day comes, or send it as a gift with a link.
 
@@ -20,6 +20,8 @@ Vellum is an iPhone and iPad app (iOS 18 or later) by Mustafa Yazgülü. Record 
 **Can I open a capsule early?** No. Nobody can open it before its date, including you and us.
 
 **Can I send a time capsule to someone else?** Yes. You share a link, and the capsule moves to the other person's iCloud. From then on it is theirs.
+
+**Can I write a letter instead of recording?** Yes. A capsule can also be a written letter of up to 2,000 characters with up to two photos. It is sealed and opened in the same way.
 
 **Is Vellum free?** The app is free to download. Extra capsules are one-time purchases, and there is no subscription.
 

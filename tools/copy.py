@@ -178,3 +178,32 @@ C["vi"] = dict(
  ideas=["Nên để gì trong hộp thời gian?",("Thư gửi bản thân trong tương lai","Kể điều bạn mong, điều bạn lo và điều không muốn quên, rồi nghe lại sau năm hay mười năm."),("Lời nhắn cho sinh nhật 18 tuổi của con","Mỗi năm ghi một lời để con nghe được giọng bạn khi con còn nhỏ."),("Hộp thời gian ngày cưới hoặc kỷ niệm","Ghi lại lời hứa hôm nay và cùng mở vào một ngày kỷ niệm sau này."),("Tốt nghiệp hoặc khởi đầu mới","Lưu lại ngày đầu tiên và nghe vào ngày cuối cùng.")],
  p=["Hộp thời gian nằm trong iCloud của bạn","Vellum không có máy chủ riêng. Nội dung được mã hóa và lưu trong tài khoản iCloud của bạn, nên chúng tôi không thể nghe. Nếu bạn xóa ứng dụng, chúng vẫn ở đó."],
  faq=["Câu hỏi thường gặp",("Tôi có thể mở sớm không?","Không. Trước ngày mở, không ai mở được, kể cả bạn và chúng tôi."),("Tôi có thể gửi cho người khác không?","Có. Bạn chia sẻ một liên kết và hộp thời gian chuyển sang iCloud của người nhận. Từ đó nó thuộc về họ."),("Vellum có miễn phí không?","Tải về miễn phí. Các hộp thêm được mua một lần, không cần đăng ký thuê bao."),("Nếu tôi đổi điện thoại thì sao?","Đăng nhập cùng Tài khoản Apple và các hộp thời gian sẽ trở lại."),("Có bản Android không?","Không. Vellum chạy trên iPhone và iPad vì lưu nội dung trong iCloud.")])
+# Letter capsules (in the app since 1.1.0): up to 2,000 characters and two photos. Added as the third question.
+LETTER = {
+ "en": ("Can I write a letter instead of recording?", "Yes. A capsule can also be a written letter of up to 2,000 characters with up to two photos. It is sealed and opened in the same way."),
+ "tr": ("Kayıt yapmak yerine mektup yazabilir miyim?", "Evet. Kapsül, 2.000 karaktere kadar yazılı bir mektup da olabilir; yanına en fazla iki fotoğraf ekleyebilirsin. Aynı şekilde mühürlenir ve açılır."),
+ "de": ("Kann ich statt einer Aufnahme einen Brief schreiben?", "Ja. Eine Kapsel kann auch ein Brief mit bis zu 2.000 Zeichen und bis zu zwei Fotos sein. Er wird genauso versiegelt und geöffnet."),
+ "fr": ("Puis-je écrire une lettre au lieu d'enregistrer ?", "Oui. Une capsule peut aussi être une lettre de 2 000 caractères maximum, avec jusqu'à deux photos. Elle est scellée et ouverte de la même façon."),
+ "es-es": ("¿Puedo escribir una carta en vez de grabar?", "Sí. Una cápsula también puede ser una carta de hasta 2000 caracteres con un máximo de dos fotos. Se sella y se abre igual."),
+ "es-mx": ("¿Puedo escribir una carta en lugar de grabar?", "Sí. Una cápsula también puede ser una carta de hasta 2,000 caracteres con un máximo de dos fotos. Se sella y se abre igual."),
+ "pt-br": ("Posso escrever uma carta em vez de gravar?", "Sim. Uma cápsula também pode ser uma carta de até 2.000 caracteres com até duas fotos. Ela é selada e aberta do mesmo jeito."),
+ "pt-pt": ("Posso escrever uma carta em vez de gravar?", "Sim. Uma cápsula também pode ser uma carta até 2000 caracteres, com um máximo de duas fotografias. É selada e aberta da mesma forma."),
+ "it": ("Posso scrivere una lettera invece di registrare?", "Sì. Una capsula può essere anche una lettera di massimo 2.000 caratteri con al massimo due foto. Si sigilla e si apre allo stesso modo."),
+ "ro": ("Pot scrie o scrisoare în loc să înregistrez?", "Da. O capsulă poate fi și o scrisoare de cel mult 2.000 de caractere, cu cel mult două fotografii. Se sigilează și se deschide la fel."),
+ "el": ("Μπορώ να γράψω ένα γράμμα αντί να ηχογραφήσω;", "Ναι. Μια κάψουλα μπορεί να είναι και γράμμα έως 2.000 χαρακτήρες, με έως δύο φωτογραφίες. Σφραγίζεται και ανοίγει με τον ίδιο τρόπο."),
+ "ru": ("Можно ли написать письмо вместо записи?", "Да. Капсула может быть и письмом до 2000 символов, к которому можно добавить до двух фотографий. Оно запечатывается и открывается так же."),
+ "ar": ("هل يمكنني كتابة رسالة بدل التسجيل؟", "نعم. يمكن أن تكون الكبسولة رسالة مكتوبة حتى 2000 حرف مع صورتين كحد أقصى. تُختم وتُفتح بالطريقة نفسها."),
+ "he": ("אפשר לכתוב מכתב במקום להקליט?", "כן. קפסולה יכולה להיות גם מכתב של עד 2,000 תווים עם עד שתי תמונות. הוא נחתם ונפתח באותה הדרך."),
+ "hi": ("क्या मैं रिकॉर्ड करने के बजाय चिट्ठी लिख सकता हूँ?", "हाँ। कैप्सूल 2,000 अक्षरों तक की लिखी हुई चिट्ठी भी हो सकता है, जिसमें अधिकतम दो फ़ोटो जोड़े जा सकते हैं। वह उसी तरह सील होता और खुलता है।"),
+ "id": ("Bisakah saya menulis surat alih-alih merekam?", "Bisa. Kapsul juga bisa berupa surat hingga 2.000 karakter dengan maksimal dua foto. Cara menyegel dan membukanya sama."),
+ "ms": ("Bolehkah saya menulis surat dan bukannya merakam?", "Boleh. Kapsul juga boleh berupa surat sehingga 2,000 aksara dengan maksimum dua foto. Ia dimeterai dan dibuka dengan cara yang sama."),
+ "ja": ("録音や録画の代わりに手紙を書けますか?", "はい。2,000文字までの手紙をカプセルにでき、写真も2枚まで添えられます。封印と開封の方法は同じです。"),
+ "ko": ("녹음 대신 편지를 쓸 수 있나요?", "네. 최대 2,000자의 편지도 캡슐로 만들 수 있고 사진을 두 장까지 넣을 수 있습니다. 봉인하고 여는 방법은 같습니다."),
+ "zh": ("可以不录制，改为写信吗？", "可以。胶囊也可以是一封最多 2,000 个字符的信，并可附上最多两张照片。封存和开启的方式相同。"),
+ "th": ("เขียนจดหมายแทนการบันทึกได้ไหม", "ได้ แคปซูลเป็นจดหมายยาวไม่เกิน 2,000 ตัวอักษรพร้อมรูปได้สูงสุดสองรูป ปิดผนึกและเปิดด้วยวิธีเดียวกัน"),
+ "vi": ("Tôi có thể viết thư thay vì ghi âm không?", "Có. Hộp cũng có thể là một lá thư dài tối đa 2.000 ký tự kèm tối đa hai ảnh. Thư được niêm phong và mở theo cùng một cách."),
+}
+for _k, _v in LETTER.items():
+    C[_k]["faq"].insert(3, _v)
+C["en"]["how"][1] = "Record a voice or video message, or write a letter with photos."
+C["tr"]["how"][1] = "Ses veya video kaydet ya da fotoğraflı bir mektup yaz."
